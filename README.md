@@ -174,6 +174,25 @@ useAppState
 ## 📁 Project Structure
 
 ```
+src/
+├── app/
+│   ├── (public)/
+│   │   └── (home)/
+│   │       └── page.tsx
+│   │
+│   ├── profile/
+│   │   ├── [username]/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   │
+│   └── components/
+│
+└── components/
+    └── Header.tsx
+
+
+=========
+
 react-pizza/
 │
 ├── public/
